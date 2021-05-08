@@ -1,0 +1,2 @@
+x 2 Jerusalem, my home. Rescue me, Join me, Don’t leave me here! x 2 My place is not here, My kingdom is not here, Rescue me! Come with me! Save me, save me, save me, Don’t leave me here, Save me, save me, save me, Don’t leave me here! My place is not here,
+Full Lyrics Visit Now : [jerusalema lyrics in english](https://www.lyricsofnewsongs.com/jerusalema-lyrics-in-english/)
